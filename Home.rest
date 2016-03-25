@@ -11,6 +11,6 @@ First ensure you have pip and virtualenv installed, then in your console termina
     source bin/activate
     pip install -r https://raw.githubusercontent.com/sveetch/boussole/master/dev_requirements.txt
 
-When pip will finish to install all requirements with success, you will be able to check for boussole version, just type: ::
+When pip has finished installing requirements with success, you will be able to check for boussole version, just type: ::
 
     boussole version
