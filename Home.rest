@@ -1,0 +1,16 @@
+Welcome to the boussole wiki!
+
+Install for development
+=======================
+
+First ensure you have pip and virtualenv installed, then in your console terminal type this: ::
+
+    mkdir boussole-dev
+    cd boussole-dev
+    virtualenv --system-site-packages .
+    source bin/activate
+    pip install -r https://raw.githubusercontent.com/sveetch/boussole/master/dev_requirements.txt
+
+When pip will finish to install all requirements with success, you will be able to check for boussole version, just type: ::
+
+    boussole version
